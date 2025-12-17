@@ -1,0 +1,60 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "title": "Wireless Headphones",
+      "price": 99.99,
+      "description": "High quality wireless headphones with noise cancellation.",
+      "category": "Electronics",
+      "image": "https://images.unsplash.com/photo-1518441313564-4b7a1f1c1c2e"
+    },
+    {
+      "id": "2",
+      "title": "Smart Watch",
+      "price": 199.99,
+      "description": "Track your fitness and notifications on the go.",
+      "category": "Wearables",
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30"
+    },
+    {
+      "id": "3",
+      "title": "Gaming Mouse",
+      "price": 49.99,
+      "description": "Ergonomic gaming mouse with RGB lighting.",
+      "category": "Electronics",
+      "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3"
+    },
+    {
+      "id": "4",
+      "title": "Running Shoes",
+      "price": 79.99,
+      "description": "Comfortable running shoes for daily use.",
+      "category": "Fashion",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff"
+    },
+    {
+      "id": "5",
+      "title": "Bluetooth Speaker",
+      "price": 59.99,
+      "description": "Portable Bluetooth speaker with deep bass.",
+      "category": "Electronics",
+      "image": "https://images.unsplash.com/photo-1585386959984-a41552231693"
+    },
+    {
+      "id": "6",
+      "title": "Laptop Backpack",
+      "price": 39.99,
+      "description": "Water-resistant backpack with laptop compartment.",
+      "category": "Accessories",
+      "image": "https://images.unsplash.com/photo-1598033129183-c4f50c736f10"
+    },
+    {
+      "id": "8",
+      "title": "Mechanical Keyboard",
+      "price": 89.99,
+      "description": "RGB mechanical keyboard for gaming and coding.",
+      "category": "Electronics",
+      "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8"
+    }
+  ]
+}
